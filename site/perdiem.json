@@ -1,0 +1,2745 @@
+{
+ "source": "GSA",
+ "years": {
+  "2027": {
+   "standard": 68,
+   "areas": [
+    {
+     "label": "Birmingham",
+     "state": "AL",
+     "rate": 80,
+     "places": [
+      "AL|Jefferson County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Gulf Shores",
+     "state": "AL",
+     "rate": 74,
+     "places": [
+      "AL|Baldwin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Huntsville",
+     "state": "AL",
+     "rate": 74,
+     "places": [
+      "AL|Madison County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Mobile",
+     "state": "AL",
+     "rate": 74,
+     "places": [
+      "AL|Mobile County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Grand Canyon / Flagstaff",
+     "state": "AZ",
+     "rate": 80,
+     "places": [
+      "AZ|Coconino County",
+      "AZ|Yavapai County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Kayenta",
+     "state": "AZ",
+     "rate": 74,
+     "places": [
+      "AZ|Navajo County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Phoenix / Scottsdale",
+     "state": "AZ",
+     "rate": 86,
+     "places": [
+      "AZ|Maricopa County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Sedona",
+     "state": "AZ",
+     "rate": 92,
+     "places": [],
+     "cities": [
+      "AZ|Sedona"
+     ]
+    },
+    {
+     "label": "Tucson",
+     "state": "AZ",
+     "rate": 80,
+     "places": [
+      "AZ|Pima County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Hot Springs",
+     "state": "AR",
+     "rate": 68,
+     "places": [
+      "AR|Garland County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Antioch / Brentwood / Concord",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Contra Costa County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Bakersfield / Ridgecrest",
+     "state": "CA",
+     "rate": 74,
+     "places": [
+      "CA|Kern County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Barstow / Ontario / Victorville",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|San Bernardino County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Death Valley",
+     "state": "CA",
+     "rate": 80,
+     "places": [
+      "CA|Inyo County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Eureka / Arcata / McKinleyville",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Humboldt County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Fresno",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Fresno County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Los Angeles",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Los Angeles County",
+      "CA|Orange County",
+      "CA|Ventura County"
+     ],
+     "cities": [
+      "CA|Edwards Air Force Base"
+     ]
+    },
+    {
+     "label": "Mammoth Lakes",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Mono County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Mill Valley / San Rafael / Novato",
+     "state": "CA",
+     "rate": 92,
+     "places": [
+      "CA|Marin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Monterey",
+     "state": "CA",
+     "rate": 92,
+     "places": [
+      "CA|Monterey County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Napa",
+     "state": "CA",
+     "rate": 92,
+     "places": [
+      "CA|Napa County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Oakhurst",
+     "state": "CA",
+     "rate": 80,
+     "places": [
+      "CA|Madera County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Oakland",
+     "state": "CA",
+     "rate": 92,
+     "places": [
+      "CA|Alameda County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Palm Springs",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Riverside County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Point Arena / Gualala",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Mendocino County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Sacramento",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Sacramento County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "San Diego",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|San Diego County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "San Francisco",
+     "state": "CA",
+     "rate": 92,
+     "places": [
+      "CA|San Francisco County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "San Luis Obispo",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|San Luis Obispo County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "San Mateo / Foster City / Belmont",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|San Mateo County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Santa Barbara",
+     "state": "CA",
+     "rate": 92,
+     "places": [
+      "CA|Santa Barbara County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Santa Cruz",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Santa Cruz County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Santa Monica",
+     "state": "CA",
+     "rate": 92,
+     "places": [],
+     "cities": [
+      "CA|Santa Monica"
+     ]
+    },
+    {
+     "label": "Santa Rosa",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Sonoma County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "South Lake Tahoe",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|El Dorado County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Stockton",
+     "state": "CA",
+     "rate": 74,
+     "places": [
+      "CA|San Joaquin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Sunnyvale / Palo Alto / San Jose",
+     "state": "CA",
+     "rate": 92,
+     "places": [
+      "CA|Santa Clara County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Tahoe City",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Placer County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Truckee",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Nevada County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Visalia",
+     "state": "CA",
+     "rate": 80,
+     "places": [
+      "CA|Tulare County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "West Sacramento / Davis",
+     "state": "CA",
+     "rate": 80,
+     "places": [
+      "CA|Yolo County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Yosemite National Park",
+     "state": "CA",
+     "rate": 86,
+     "places": [
+      "CA|Mariposa County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Aspen",
+     "state": "CO",
+     "rate": 92,
+     "places": [
+      "CO|Pitkin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Boulder / Broomfield",
+     "state": "CO",
+     "rate": 80,
+     "places": [
+      "CO|Boulder County",
+      "CO|Broomfield County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Colorado Springs",
+     "state": "CO",
+     "rate": 86,
+     "places": [
+      "CO|El Paso County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Cortez",
+     "state": "CO",
+     "rate": 74,
+     "places": [
+      "CO|Montezuma County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Crested Butte / Gunnison",
+     "state": "CO",
+     "rate": 86,
+     "places": [
+      "CO|Gunnison County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Denver / Aurora",
+     "state": "CO",
+     "rate": 92,
+     "places": [
+      "CO|Denver County",
+      "CO|Adams County",
+      "CO|Arapahoe County",
+      "CO|Jefferson County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Douglas",
+     "state": "CO",
+     "rate": 80,
+     "places": [
+      "CO|Douglas County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Durango",
+     "state": "CO",
+     "rate": 80,
+     "places": [
+      "CO|La Plata County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Fort Collins / Loveland",
+     "state": "CO",
+     "rate": 80,
+     "places": [
+      "CO|Larimer County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Grand Lake",
+     "state": "CO",
+     "rate": 86,
+     "places": [
+      "CO|Grand County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Montrose",
+     "state": "CO",
+     "rate": 74,
+     "places": [
+      "CO|Montrose County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Silverthorne / Breckenridge",
+     "state": "CO",
+     "rate": 92,
+     "places": [
+      "CO|Summit County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Steamboat Springs",
+     "state": "CO",
+     "rate": 92,
+     "places": [
+      "CO|Routt County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Telluride",
+     "state": "CO",
+     "rate": 92,
+     "places": [
+      "CO|San Miguel County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Vail",
+     "state": "CO",
+     "rate": 92,
+     "places": [
+      "CO|Eagle County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Bridgeport / Danbury",
+     "state": "CT",
+     "rate": 86,
+     "places": [
+      "CT|Fairfield County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Hartford",
+     "state": "CT",
+     "rate": 80,
+     "places": [
+      "CT|Hartford County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "New Haven",
+     "state": "CT",
+     "rate": 80,
+     "places": [
+      "CT|New Haven County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "New London / Groton",
+     "state": "CT",
+     "rate": 86,
+     "places": [
+      "CT|New London County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Lewes",
+     "state": "DE",
+     "rate": 74,
+     "places": [
+      "DE|Sussex County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Wilmington",
+     "state": "DE",
+     "rate": 74,
+     "places": [
+      "DE|New Castle County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "District of Columbia",
+     "state": "DC",
+     "rate": 92,
+     "places": [
+      "DC|District of Columbia",
+      "MD|Montgomery County",
+      "MD|Prince George's County",
+      "VA|Arlington County",
+      "VA|Fairfax County",
+      "VA|City of Alexandria",
+      "VA|City of Fairfax",
+      "VA|City of Falls Church"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Boca Raton / Delray Beach / Jupiter",
+     "state": "FL",
+     "rate": 86,
+     "places": [
+      "FL|Hendry County",
+      "FL|Palm Beach County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Bradenton",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Manatee County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Cocoa Beach",
+     "state": "FL",
+     "rate": 74,
+     "places": [
+      "FL|Brevard County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Daytona Beach",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Volusia County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Fort Lauderdale",
+     "state": "FL",
+     "rate": 86,
+     "places": [
+      "FL|Broward County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Fort Myers",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Lee County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Fort Walton Beach / De Funiak Springs",
+     "state": "FL",
+     "rate": 86,
+     "places": [
+      "FL|Okaloosa County",
+      "FL|Walton County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Gulf Breeze",
+     "state": "FL",
+     "rate": 74,
+     "places": [
+      "FL|Santa Rosa County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Key West",
+     "state": "FL",
+     "rate": 86,
+     "places": [
+      "FL|Monroe County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Miami",
+     "state": "FL",
+     "rate": 92,
+     "places": [
+      "FL|Miami-Dade County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Naples",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Collier County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Orlando",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Orange County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Panama City",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Bay County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Pensacola",
+     "state": "FL",
+     "rate": 74,
+     "places": [
+      "FL|Escambia County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Punta Gorda",
+     "state": "FL",
+     "rate": 74,
+     "places": [
+      "FL|Charlotte County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Sarasota",
+     "state": "FL",
+     "rate": 86,
+     "places": [
+      "FL|Sarasota County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Sebring",
+     "state": "FL",
+     "rate": 74,
+     "places": [
+      "FL|Highlands County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "St. Augustine",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|St. Johns County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Stuart",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Martin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Tallahassee",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Leon County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Tampa / St. Petersburg",
+     "state": "FL",
+     "rate": 80,
+     "places": [
+      "FL|Hillsborough County",
+      "FL|Pinellas County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Vero Beach",
+     "state": "FL",
+     "rate": 74,
+     "places": [
+      "FL|Indian River County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Athens",
+     "state": "GA",
+     "rate": 74,
+     "places": [
+      "GA|Clarke County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Atlanta",
+     "state": "GA",
+     "rate": 86,
+     "places": [
+      "GA|DeKalb County",
+      "GA|Fulton County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Augusta",
+     "state": "GA",
+     "rate": 74,
+     "places": [
+      "GA|Richmond County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Jekyll Island / Brunswick",
+     "state": "GA",
+     "rate": 86,
+     "places": [
+      "GA|Glynn County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Marietta",
+     "state": "GA",
+     "rate": 74,
+     "places": [
+      "GA|Cobb County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Savannah",
+     "state": "GA",
+     "rate": 80,
+     "places": [
+      "GA|Chatham County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Boise",
+     "state": "ID",
+     "rate": 86,
+     "places": [
+      "ID|Ada County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Coeur d'Alene",
+     "state": "ID",
+     "rate": 74,
+     "places": [
+      "ID|Kootenai County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Sun Valley / Ketchum",
+     "state": "ID",
+     "rate": 80,
+     "places": [
+      "ID|Blaine County",
+      "ID|Elmore County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Bolingbrook / Romeoville / Lemont",
+     "state": "IL",
+     "rate": 74,
+     "places": [
+      "IL|Will County"
+     ],
+     "cities": [
+      "IL|Lemont"
+     ]
+    },
+    {
+     "label": "Chicago",
+     "state": "IL",
+     "rate": 92,
+     "places": [
+      "IL|Cook County",
+      "IL|Lake County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "East St. Louis / O'Fallon / Fairview Heights",
+     "state": "IL",
+     "rate": 86,
+     "places": [
+      "IL|St. Clair County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Oakbrook Terrace",
+     "state": "IL",
+     "rate": 80,
+     "places": [
+      "IL|DuPage County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Bloomington",
+     "state": "IN",
+     "rate": 74,
+     "places": [
+      "IN|Monroe County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Indianapolis / Carmel",
+     "state": "IN",
+     "rate": 80,
+     "places": [
+      "IN|Hamilton County",
+      "IN|Marion County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Lafayette / West Lafayette",
+     "state": "IN",
+     "rate": 74,
+     "places": [
+      "IN|Tippecanoe County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Dallas",
+     "state": "IA",
+     "rate": 80,
+     "places": [
+      "IA|Dallas County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Des Moines",
+     "state": "IA",
+     "rate": 80,
+     "places": [
+      "IA|Polk County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Kansas City / Overland Park",
+     "state": "KS",
+     "rate": 80,
+     "places": [
+      "KS|Johnson County",
+      "KS|Leavenworth County",
+      "KS|Wyandotte County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Boone",
+     "state": "KY",
+     "rate": 68,
+     "places": [
+      "KY|Boone County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Kenton",
+     "state": "KY",
+     "rate": 86,
+     "places": [
+      "KY|Kenton County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Lexington",
+     "state": "KY",
+     "rate": 80,
+     "places": [
+      "KY|Fayette County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Louisville",
+     "state": "KY",
+     "rate": 80,
+     "places": [
+      "KY|Jefferson County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Alexandria / Leesville / Natchitoches",
+     "state": "LA",
+     "rate": 68,
+     "places": [
+      "LA|Allen Parish",
+      "LA|Jefferson Davis Parish",
+      "LA|Natchitoches Parish",
+      "LA|Rapides Parish",
+      "LA|Vernon Parish"
+     ],
+     "cities": []
+    },
+    {
+     "label": "New Orleans",
+     "state": "LA",
+     "rate": 80,
+     "places": [
+      "LA|Jefferson Parish",
+      "LA|Orleans Parish"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Bar Harbor / Rockport",
+     "state": "ME",
+     "rate": 92,
+     "places": [
+      "ME|Hancock County",
+      "ME|Knox County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Kennebunk / Kittery / Sanford",
+     "state": "ME",
+     "rate": 86,
+     "places": [
+      "ME|York County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Portland",
+     "state": "ME",
+     "rate": 80,
+     "places": [
+      "ME|Cumberland County",
+      "ME|Sagadahoc County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Aberdeen / Bel Air / Belcamp",
+     "state": "MD",
+     "rate": 74,
+     "places": [
+      "MD|Harford County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Annapolis",
+     "state": "MD",
+     "rate": 80,
+     "places": [
+      "MD|Anne Arundel County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Baltimore City",
+     "state": "MD",
+     "rate": 86,
+     "places": [
+      "MD|City of Baltimore"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Cambridge / St. Michaels",
+     "state": "MD",
+     "rate": 80,
+     "places": [
+      "MD|Dorchester County",
+      "MD|Talbot County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Centreville",
+     "state": "MD",
+     "rate": 74,
+     "places": [
+      "MD|Queen Anne's County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Columbia",
+     "state": "MD",
+     "rate": 86,
+     "places": [
+      "MD|Howard County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Ocean City",
+     "state": "MD",
+     "rate": 80,
+     "places": [
+      "MD|Worcester County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Andover",
+     "state": "MA",
+     "rate": 80,
+     "places": [
+      "MA|Essex County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Boston / Cambridge",
+     "state": "MA",
+     "rate": 92,
+     "places": [
+      "MA|Suffolk County"
+     ],
+     "cities": [
+      "MA|Cambridge"
+     ]
+    },
+    {
+     "label": "Burlington / Woburn",
+     "state": "MA",
+     "rate": 86,
+     "places": [
+      "MA|Middlesex County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Falmouth",
+     "state": "MA",
+     "rate": 86,
+     "places": [],
+     "cities": [
+      "MA|Falmouth"
+     ]
+    },
+    {
+     "label": "Hyannis",
+     "state": "MA",
+     "rate": 92,
+     "places": [
+      "MA|Barnstable County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Martha's Vineyard",
+     "state": "MA",
+     "rate": 92,
+     "places": [
+      "MA|Dukes County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Nantucket",
+     "state": "MA",
+     "rate": 92,
+     "places": [
+      "MA|Nantucket County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Northampton",
+     "state": "MA",
+     "rate": 80,
+     "places": [
+      "MA|Hampshire County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Pittsfield",
+     "state": "MA",
+     "rate": 86,
+     "places": [
+      "MA|Berkshire County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Plymouth / Taunton / New Bedford",
+     "state": "MA",
+     "rate": 80,
+     "places": [
+      "MA|Bristol County",
+      "MA|Plymouth County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Quincy",
+     "state": "MA",
+     "rate": 80,
+     "places": [
+      "MA|Norfolk County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Springfield",
+     "state": "MA",
+     "rate": 74,
+     "places": [
+      "MA|Hampden County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Worcester",
+     "state": "MA",
+     "rate": 80,
+     "places": [
+      "MA|Worcester County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Ann Arbor",
+     "state": "MI",
+     "rate": 80,
+     "places": [
+      "MI|Washtenaw County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Detroit",
+     "state": "MI",
+     "rate": 74,
+     "places": [
+      "MI|Wayne County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Grand Rapids",
+     "state": "MI",
+     "rate": 80,
+     "places": [
+      "MI|Kent County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Holland",
+     "state": "MI",
+     "rate": 74,
+     "places": [
+      "MI|Ottawa County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Mackinac Island",
+     "state": "MI",
+     "rate": 86,
+     "places": [
+      "MI|Mackinac County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Midland",
+     "state": "MI",
+     "rate": 74,
+     "places": [
+      "MI|Midland County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Muskegon",
+     "state": "MI",
+     "rate": 68,
+     "places": [
+      "MI|Muskegon County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Petoskey",
+     "state": "MI",
+     "rate": 86,
+     "places": [
+      "MI|Emmet County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Pontiac / Auburn Hills",
+     "state": "MI",
+     "rate": 80,
+     "places": [
+      "MI|Oakland County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "South Haven",
+     "state": "MI",
+     "rate": 68,
+     "places": [
+      "MI|Van Buren County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Traverse City",
+     "state": "MI",
+     "rate": 80,
+     "places": [
+      "MI|Grand Traverse County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Duluth",
+     "state": "MN",
+     "rate": 86,
+     "places": [
+      "MN|St. Louis County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Minneapolis / St. Paul",
+     "state": "MN",
+     "rate": 92,
+     "places": [
+      "MN|Hennepin County",
+      "MN|Ramsey County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Rochester",
+     "state": "MN",
+     "rate": 80,
+     "places": [
+      "MN|Olmsted County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Oxford",
+     "state": "MS",
+     "rate": 68,
+     "places": [
+      "MS|Lafayette County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Southaven",
+     "state": "MS",
+     "rate": 68,
+     "places": [
+      "MS|DeSoto County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Starkville",
+     "state": "MS",
+     "rate": 68,
+     "places": [
+      "MS|Oktibbeha County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Kansas City",
+     "state": "MO",
+     "rate": 80,
+     "places": [
+      "MO|Cass County",
+      "MO|Clay County",
+      "MO|Jackson County",
+      "MO|Platte County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "St. Louis",
+     "state": "MO",
+     "rate": 86,
+     "places": [
+      "MO|St. Charles County",
+      "MO|St. Louis County",
+      "MO|City of St. Louis"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Big Sky / West Yellowstone / Gardiner",
+     "state": "MT",
+     "rate": 80,
+     "places": [
+      "MT|Gallatin County",
+      "MT|Park County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Helena",
+     "state": "MT",
+     "rate": 74,
+     "places": [
+      "MT|Lewis and Clark County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Kalispell / Whitefish",
+     "state": "MT",
+     "rate": 80,
+     "places": [
+      "MT|Flathead County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Missoula",
+     "state": "MT",
+     "rate": 74,
+     "places": [
+      "MT|Missoula County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Omaha",
+     "state": "NE",
+     "rate": 80,
+     "places": [
+      "NE|Douglas County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Incline Village / Reno / Sparks",
+     "state": "NV",
+     "rate": 80,
+     "places": [
+      "NV|Washoe County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Las Vegas",
+     "state": "NV",
+     "rate": 86,
+     "places": [
+      "NV|Clark County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Concord",
+     "state": "NH",
+     "rate": 74,
+     "places": [
+      "NH|Merrimack County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Conway",
+     "state": "NH",
+     "rate": 80,
+     "places": [
+      "NH|Carroll County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Durham",
+     "state": "NH",
+     "rate": 74,
+     "places": [
+      "NH|Strafford County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Laconia",
+     "state": "NH",
+     "rate": 74,
+     "places": [
+      "NH|Belknap County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Lebanon / Lincoln / West Lebanon",
+     "state": "NH",
+     "rate": 74,
+     "places": [
+      "NH|Grafton County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Manchester",
+     "state": "NH",
+     "rate": 74,
+     "places": [
+      "NH|Hillsborough County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Portsmouth",
+     "state": "NH",
+     "rate": 74,
+     "places": [
+      "NH|Rockingham County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Cherry Hill / Moorestown",
+     "state": "NJ",
+     "rate": 80,
+     "places": [
+      "NJ|Burlington County",
+      "NJ|Camden County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Eatontown / Freehold",
+     "state": "NJ",
+     "rate": 86,
+     "places": [
+      "NJ|Monmouth County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Edison / Piscataway",
+     "state": "NJ",
+     "rate": 80,
+     "places": [
+      "NJ|Middlesex County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Flemington",
+     "state": "NJ",
+     "rate": 80,
+     "places": [
+      "NJ|Hunterdon County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Newark",
+     "state": "NJ",
+     "rate": 86,
+     "places": [
+      "NJ|Bergen County",
+      "NJ|Essex County",
+      "NJ|Hudson County",
+      "NJ|Passaic County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Parsippany",
+     "state": "NJ",
+     "rate": 80,
+     "places": [
+      "NJ|Morris County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Princeton / Trenton",
+     "state": "NJ",
+     "rate": 86,
+     "places": [
+      "NJ|Mercer County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Somerset",
+     "state": "NJ",
+     "rate": 80,
+     "places": [
+      "NJ|Somerset County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Springfield / Cranford / New Providence",
+     "state": "NJ",
+     "rate": 80,
+     "places": [
+      "NJ|Union County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Toms River",
+     "state": "NJ",
+     "rate": 74,
+     "places": [
+      "NJ|Ocean County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Albuquerque",
+     "state": "NM",
+     "rate": 80,
+     "places": [
+      "NM|Bernalillo County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Carlsbad",
+     "state": "NM",
+     "rate": 74,
+     "places": [
+      "NM|Eddy County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Santa Fe",
+     "state": "NM",
+     "rate": 80,
+     "places": [
+      "NM|Santa Fe County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Taos",
+     "state": "NM",
+     "rate": 74,
+     "places": [
+      "NM|Taos County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Albany",
+     "state": "NY",
+     "rate": 86,
+     "places": [
+      "NY|Albany County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Binghamton",
+     "state": "NY",
+     "rate": 74,
+     "places": [
+      "NY|Broome County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Buffalo",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Erie County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Floral Park / Garden City / Great Neck",
+     "state": "NY",
+     "rate": 86,
+     "places": [
+      "NY|Nassau County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Glens Falls",
+     "state": "NY",
+     "rate": 86,
+     "places": [
+      "NY|Warren County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Ithaca",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Tompkins County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Kingston",
+     "state": "NY",
+     "rate": 86,
+     "places": [
+      "NY|Ulster County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Lake Placid",
+     "state": "NY",
+     "rate": 86,
+     "places": [
+      "NY|Essex County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "New York City",
+     "state": "NY",
+     "rate": 92,
+     "places": [
+      "NY|Bronx County",
+      "NY|Kings County",
+      "NY|New York County",
+      "NY|Queens County",
+      "NY|Richmond County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Niagara Falls",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Niagara County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Nyack / Palisades",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Rockland County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Poughkeepsie",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Dutchess County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Riverhead / Ronkonkoma / Melville",
+     "state": "NY",
+     "rate": 86,
+     "places": [
+      "NY|Suffolk County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Rochester",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Monroe County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Saratoga Springs / Schenectady",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Saratoga County",
+      "NY|Schenectady County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Syracuse / Oswego",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Onondaga County",
+      "NY|Oswego County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Tarrytown / White Plains / New Rochelle",
+     "state": "NY",
+     "rate": 92,
+     "places": [
+      "NY|Westchester County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Troy",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Rensselaer County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "West Point",
+     "state": "NY",
+     "rate": 80,
+     "places": [
+      "NY|Orange County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Asheville",
+     "state": "NC",
+     "rate": 80,
+     "places": [
+      "NC|Buncombe County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Atlantic Beach / Morehead City",
+     "state": "NC",
+     "rate": 74,
+     "places": [
+      "NC|Carteret County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Chapel Hill",
+     "state": "NC",
+     "rate": 80,
+     "places": [
+      "NC|Orange County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Charlotte",
+     "state": "NC",
+     "rate": 80,
+     "places": [
+      "NC|Mecklenburg County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Durham",
+     "state": "NC",
+     "rate": 74,
+     "places": [
+      "NC|Durham County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Fayetteville",
+     "state": "NC",
+     "rate": 68,
+     "places": [
+      "NC|Cumberland County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Greensboro",
+     "state": "NC",
+     "rate": 74,
+     "places": [
+      "NC|Guilford County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Kill Devil Hills",
+     "state": "NC",
+     "rate": 74,
+     "places": [
+      "NC|Dare County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Raleigh",
+     "state": "NC",
+     "rate": 74,
+     "places": [
+      "NC|Wake County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Wilmington",
+     "state": "NC",
+     "rate": 74,
+     "places": [
+      "NC|New Hanover County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Cincinnati",
+     "state": "OH",
+     "rate": 86,
+     "places": [
+      "OH|Clermont County",
+      "OH|Hamilton County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Cleveland",
+     "state": "OH",
+     "rate": 80,
+     "places": [
+      "OH|Cuyahoga County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Columbus",
+     "state": "OH",
+     "rate": 80,
+     "places": [
+      "OH|Franklin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Dayton / Fairborn",
+     "state": "OH",
+     "rate": 74,
+     "places": [
+      "OH|Greene County",
+      "OH|Montgomery County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Hamilton",
+     "state": "OH",
+     "rate": 74,
+     "places": [
+      "OH|Butler County",
+      "OH|Warren County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Sandusky",
+     "state": "OH",
+     "rate": 68,
+     "places": [
+      "OH|Erie County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Oklahoma City",
+     "state": "OK",
+     "rate": 80,
+     "places": [
+      "OK|Oklahoma County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Beaverton",
+     "state": "OR",
+     "rate": 80,
+     "places": [
+      "OR|Washington County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Bend",
+     "state": "OR",
+     "rate": 86,
+     "places": [
+      "OR|Deschutes County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Clackamas",
+     "state": "OR",
+     "rate": 80,
+     "places": [
+      "OR|Clackamas County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Eugene / Florence",
+     "state": "OR",
+     "rate": 80,
+     "places": [
+      "OR|Lane County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Lincoln City",
+     "state": "OR",
+     "rate": 92,
+     "places": [
+      "OR|Lincoln County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Portland",
+     "state": "OR",
+     "rate": 86,
+     "places": [
+      "OR|Multnomah County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Seaside",
+     "state": "OR",
+     "rate": 86,
+     "places": [
+      "OR|Clatsop County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Bucks",
+     "state": "PA",
+     "rate": 80,
+     "places": [
+      "PA|Bucks County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Chester / Radnor / Essington",
+     "state": "PA",
+     "rate": 80,
+     "places": [
+      "PA|Delaware County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Gettysburg",
+     "state": "PA",
+     "rate": 68,
+     "places": [
+      "PA|Adams County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Harrisburg",
+     "state": "PA",
+     "rate": 74,
+     "places": [
+      "PA|Dauphin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Hershey",
+     "state": "PA",
+     "rate": 80,
+     "places": [],
+     "cities": [
+      "PA|Hershey"
+     ]
+    },
+    {
+     "label": "Lancaster",
+     "state": "PA",
+     "rate": 74,
+     "places": [
+      "PA|Lancaster County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Malvern / Frazer / Berwyn",
+     "state": "PA",
+     "rate": 80,
+     "places": [
+      "PA|Chester County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Montgomery",
+     "state": "PA",
+     "rate": 80,
+     "places": [
+      "PA|Montgomery County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Philadelphia",
+     "state": "PA",
+     "rate": 92,
+     "places": [
+      "PA|Philadelphia County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Pittsburgh",
+     "state": "PA",
+     "rate": 80,
+     "places": [
+      "PA|Allegheny County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Reading",
+     "state": "PA",
+     "rate": 74,
+     "places": [
+      "PA|Berks County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "State College",
+     "state": "PA",
+     "rate": 74,
+     "places": [
+      "PA|Centre County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Jamestown / Middletown / Newport",
+     "state": "RI",
+     "rate": 80,
+     "places": [
+      "RI|Newport County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Providence / Bristol",
+     "state": "RI",
+     "rate": 80,
+     "places": [
+      "RI|Bristol County",
+      "RI|Providence County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Charleston",
+     "state": "SC",
+     "rate": 92,
+     "places": [
+      "SC|Berkeley County",
+      "SC|Charleston County",
+      "SC|Dorchester County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Columbia",
+     "state": "SC",
+     "rate": 74,
+     "places": [
+      "SC|Lexington County",
+      "SC|Richland County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Hilton Head",
+     "state": "SC",
+     "rate": 80,
+     "places": [
+      "SC|Beaufort County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Myrtle Beach",
+     "state": "SC",
+     "rate": 74,
+     "places": [
+      "SC|Horry County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Deadwood / Spearfish",
+     "state": "SD",
+     "rate": 80,
+     "places": [
+      "SD|Lawrence County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Hot Springs",
+     "state": "SD",
+     "rate": 74,
+     "places": [
+      "SD|Custer County",
+      "SD|Fall River County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Rapid City",
+     "state": "SD",
+     "rate": 74,
+     "places": [
+      "SD|Pennington County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Brentwood / Franklin",
+     "state": "TN",
+     "rate": 86,
+     "places": [
+      "TN|Williamson County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Chattanooga",
+     "state": "TN",
+     "rate": 74,
+     "places": [
+      "TN|Hamilton County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Knoxville",
+     "state": "TN",
+     "rate": 74,
+     "places": [
+      "TN|Knox County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Memphis",
+     "state": "TN",
+     "rate": 74,
+     "places": [
+      "TN|Shelby County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Nashville",
+     "state": "TN",
+     "rate": 86,
+     "places": [
+      "TN|Davidson County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Arlington / Fort Worth / Grapevine",
+     "state": "TX",
+     "rate": 80,
+     "places": [
+      "TX|Tarrant County"
+     ],
+     "cities": [
+      "TX|Grapevine"
+     ]
+    },
+    {
+     "label": "Austin",
+     "state": "TX",
+     "rate": 80,
+     "places": [
+      "TX|Travis County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Big Spring",
+     "state": "TX",
+     "rate": 68,
+     "places": [
+      "TX|Howard County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Dallas",
+     "state": "TX",
+     "rate": 80,
+     "places": [
+      "TX|Dallas County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Galveston",
+     "state": "TX",
+     "rate": 74,
+     "places": [
+      "TX|Galveston County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Houston",
+     "state": "TX",
+     "rate": 80,
+     "places": [
+      "TX|Fort Bend County",
+      "TX|Harris County",
+      "TX|Montgomery County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Midland / Odessa",
+     "state": "TX",
+     "rate": 74,
+     "places": [
+      "TX|Andrews County",
+      "TX|Ector County",
+      "TX|Martin County",
+      "TX|Midland County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Pecos",
+     "state": "TX",
+     "rate": 74,
+     "places": [
+      "TX|Reeves County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Plano",
+     "state": "TX",
+     "rate": 80,
+     "places": [
+      "TX|Collin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "San Antonio",
+     "state": "TX",
+     "rate": 74,
+     "places": [
+      "TX|Bexar County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "South Padre Island",
+     "state": "TX",
+     "rate": 74,
+     "places": [
+      "TX|Cameron County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Moab",
+     "state": "UT",
+     "rate": 86,
+     "places": [
+      "UT|Grand County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Park City",
+     "state": "UT",
+     "rate": 92,
+     "places": [
+      "UT|Summit County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Provo",
+     "state": "UT",
+     "rate": 74,
+     "places": [
+      "UT|Utah County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Salt Lake City",
+     "state": "UT",
+     "rate": 80,
+     "places": [
+      "UT|Salt Lake County",
+      "UT|Tooele County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Burlington",
+     "state": "VT",
+     "rate": 86,
+     "places": [
+      "VT|Chittenden County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Manchester",
+     "state": "VT",
+     "rate": 86,
+     "places": [
+      "VT|Bennington County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Montpelier",
+     "state": "VT",
+     "rate": 74,
+     "places": [
+      "VT|Washington County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Stowe",
+     "state": "VT",
+     "rate": 86,
+     "places": [
+      "VT|Lamoille County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "White River Junction",
+     "state": "VT",
+     "rate": 86,
+     "places": [
+      "VT|Windsor County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Blacksburg",
+     "state": "VA",
+     "rate": 68,
+     "places": [
+      "VA|Montgomery County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Charlottesville",
+     "state": "VA",
+     "rate": 80,
+     "places": [
+      "VA|Albemarle County",
+      "VA|City of Charlottesville"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Loudoun",
+     "state": "VA",
+     "rate": 80,
+     "places": [
+      "VA|Loudoun County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Lynchburg",
+     "state": "VA",
+     "rate": 68,
+     "places": [
+      "VA|Campbell County",
+      "VA|City of Lynchburg"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Richmond",
+     "state": "VA",
+     "rate": 80,
+     "places": [
+      "VA|City of Richmond"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Roanoke",
+     "state": "VA",
+     "rate": 74,
+     "places": [
+      "VA|City of Roanoke"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Virginia Beach",
+     "state": "VA",
+     "rate": 74,
+     "places": [
+      "VA|City of Virginia Beach"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Wallops Island",
+     "state": "VA",
+     "rate": 68,
+     "places": [
+      "VA|Accomack County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Williamsburg / York",
+     "state": "VA",
+     "rate": 80,
+     "places": [
+      "VA|James City County",
+      "VA|York County",
+      "VA|City of Williamsburg"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Everett / Lynnwood",
+     "state": "WA",
+     "rate": 86,
+     "places": [
+      "WA|Snohomish County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Ocean Shores",
+     "state": "WA",
+     "rate": 86,
+     "places": [
+      "WA|Grays Harbor County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Olympia / Tumwater",
+     "state": "WA",
+     "rate": 80,
+     "places": [
+      "WA|Thurston County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Port Angeles / Port Townsend",
+     "state": "WA",
+     "rate": 92,
+     "places": [
+      "WA|Clallam County",
+      "WA|Jefferson County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Richland / Pasco",
+     "state": "WA",
+     "rate": 86,
+     "places": [
+      "WA|Benton County",
+      "WA|Franklin County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Seattle",
+     "state": "WA",
+     "rate": 92,
+     "places": [
+      "WA|King County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Spokane",
+     "state": "WA",
+     "rate": 86,
+     "places": [
+      "WA|Spokane County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Tacoma",
+     "state": "WA",
+     "rate": 86,
+     "places": [
+      "WA|Pierce County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Vancouver",
+     "state": "WA",
+     "rate": 86,
+     "places": [
+      "WA|Clark County",
+      "WA|Cowlitz County",
+      "WA|Skamania County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Charles Town",
+     "state": "WV",
+     "rate": 68,
+     "places": [
+      "WV|Jefferson County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Charleston",
+     "state": "WV",
+     "rate": 68,
+     "places": [
+      "WV|Kanawha County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Madison",
+     "state": "WI",
+     "rate": 80,
+     "places": [
+      "WI|Dane County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Milwaukee",
+     "state": "WI",
+     "rate": 80,
+     "places": [
+      "WI|Milwaukee County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Sturgeon Bay",
+     "state": "WI",
+     "rate": 80,
+     "places": [
+      "WI|Door County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Cody",
+     "state": "WY",
+     "rate": 74,
+     "places": [
+      "WY|Park County"
+     ],
+     "cities": []
+    },
+    {
+     "label": "Jackson / Pinedale",
+     "state": "WY",
+     "rate": 92,
+     "places": [
+      "WY|Sublette County",
+      "WY|Teton County"
+     ],
+     "cities": []
+    }
+   ]
+  }
+ }
+}

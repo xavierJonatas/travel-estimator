@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instructor travel estimator</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171b);--ink:light-dark(#23252b,#f3f4f7);--soft:light-dark(#586077,#b3b9c8);--card:light-dark(#eff0f5,#24272e);--field:light-dark(#fff,#15171b);--line:light-dark(#878da0,#767d8f);--rule:light-dark(#d3d6e0,#3c414c);--red:#d0112b;--bad:light-dark(#b00d24,#ff9aa2);--focus:light-dark(#2450d8,#9db4ff);--wide:Archivo,Verdana,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,p{margin:0}button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+h1,.check,.codes,#total,.item b,.go,#copy,.mode,#gsaBox b{font-family:var(--wide);font-stretch:125%}
+header{margin:clamp(8px,1.6vw,24px) clamp(8px,1.6vw,24px) 0;padding:clamp(32px,5vw,72px) clamp(16px,4vw,72px) clamp(190px,19vw,250px);border-radius:clamp(20px,2.6vw,36px);background:linear-gradient(155deg,#7b191e 4%,#a31522 36%,#d0112b 68%,#fb2735 96%);color:#fff}
+header>*{max-width:1180px;margin-inline:auto}
+h1{font-size:clamp(28px,4.2vw,52px);line-height:1.18;font-weight:700;text-wrap:balance}h1 span{display:block;font-weight:400}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,390px);gap:16px;align-items:start;max-width:1228px;margin:calc(-1*clamp(150px,15vw,200px)) auto 0;padding:0 24px 48px}
+form{display:grid;gap:16px}
+.card{background:var(--card);border-radius:18px;padding:clamp(18px,2.6vw,32px)}.card>:first-child{margin-top:0}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:20px;align-items:start}
+label,legend{display:block;font-weight:600;margin-bottom:6px;padding:0}
+input:not([type=radio],[type=checkbox]),select{width:100%;height:48px;padding:0 14px;background:var(--field);border:1px solid var(--line);border-radius:10px}
+select+input{margin-top:8px}::placeholder{color:var(--soft);opacity:1}
+input[aria-invalid=true]{border:2px solid var(--bad)}
+small{display:block;font-size:14px;color:var(--soft);margin-top:6px;line-height:1.45}small.bad{color:var(--bad)}small a,#gsaBox a{color:inherit}#gsaBox a{display:inline-block;padding:6px 0}
+fieldset{border:0;margin:22px 0 0;padding:0}
+.mode{display:grid;grid-template-columns:1fr 1fr;padding:4px;background:var(--field);border:1px solid var(--line);border-radius:99px;max-width:400px;font-size:15px}
+.mode label{margin:0;position:relative;display:flex;justify-content:center;align-items:center;min-height:44px;border-radius:99px;cursor:pointer}
+.mode input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.mode label:has(:checked){background:var(--red);color:#fff}.mode label:has(:focus-visible){outline:3px solid var(--focus);outline-offset:2px}
+.city{position:relative}.city ul{position:absolute;z-index:5;top:82px;left:0;right:0;margin:0;padding:6px;list-style:none;background:var(--field);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px #0003}
+.city li{padding:10px 12px;min-height:44px;border-radius:8px;cursor:pointer}.city li[aria-selected=true],.city li:hover{background:var(--red);color:#fff}
+.go{display:inline-flex;align-items:center;gap:12px;min-height:46px;padding:8px 24px;background:var(--red);color:#fff;font-size:15px;font-weight:700;border-radius:99px;text-decoration:none;transition:background .15s}
+.go::after{content:"";width:9px;height:9px;border:solid;border-width:2px 2px 0 0;background:linear-gradient(to bottom right,#0000 44%,currentColor 44% 56%,#0000 56%)}
+.go:hover{background:#a80d22}.go:not([href]){background:light-dark(#d9dce5,#3a3f4a);color:var(--soft)}
+.find{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:20px}.find small{flex:1 1 220px;margin:0}
+.check{display:flex;gap:14px;align-items:center;min-height:32px;margin:0;font-size:clamp(17px,1.7vw,20px);font-weight:700;cursor:pointer}.check input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--red)}
+.check.sub{margin-top:16px;min-height:44px;font:600 16px/1.4 Inter,"Segoe UI",Arial,sans-serif}.check.sub+.row{margin-top:10px}
+.lab{font-weight:600}#gsaBox p{margin-top:4px;font-size:17px;line-height:1.35}
+button.link{justify-self:start;background:none;border:0;padding:10px 4px;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+aside{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;color:#fff;border-radius:18px;padding:clamp(22px,2.4vw,32px);background:linear-gradient(150deg,#0c0d10 8%,#0a1236 48%,#4d1030 78%,#b8122a 108%);--focus:#fff}
+.codes{display:grid;grid-template-columns:auto minmax(36px,1fr) auto;gap:14px;align-items:center;font-size:clamp(30px,3vw,38px);font-weight:700;line-height:1}
+.codes svg{width:100%;height:44px;overflow:visible}.places{display:flex;justify-content:space-between;gap:20px;font-weight:600;line-height:1.3;margin-top:8px}.places span:last-child{text-align:right}
+#when{margin-top:10px;min-height:24px;color:#d5d9e6}
+#lines{margin-top:18px}.item{display:grid;grid-template-columns:1fr auto;gap:3px 16px;padding:14px 0;border-top:1px solid #ffffff4d}.item b{font-size:15px}.item span{grid-column:1/-1;overflow-wrap:anywhere;font-size:14px;color:#d5d9e6}
+.sum{border-top:2px solid #fff;padding-top:14px}.sum output{display:block;font-size:clamp(36px,3.6vw,46px);font-weight:700;line-height:1.2;white-space:nowrap}
+#copy{width:100%;min-height:48px;margin:16px 0 14px;border:0;border-radius:99px;background:#fff;color:#23252b;font-size:15px;font-weight:700;cursor:pointer}#copy:hover{background:#dfe2ec}.fine{font-size:14px;line-height:1.45}
+textarea{width:100%;height:180px;padding:10px;font:14px/1.4 inherit;margin-bottom:12px;border-radius:10px;background:#fff;color:#23252b}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);padding-inline:clamp(16px,4vw,40px)}aside{position:static;max-height:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><header><h1>Instructor travel estimator.<span>Flight or car, hotel and meals in one total.</span></h1></header>
+<main><form id="form" autocomplete="off">
+<div class="card"><div class="row">
+<div class="city"><label for="from">Instructor travels from</label><input id="from" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="fromList" aria-describedby="fromHint" placeholder="City"><ul id="fromList" role="listbox" hidden></ul><small id="fromHint"></small></div>
+<div class="city"><label for="to">Destination city</label><input id="to" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="toList" aria-describedby="toHint" placeholder="City"><ul id="toList" role="listbox" hidden></ul><small id="toHint"></small></div></div>
+<fieldset><legend>Travel by</legend><div class="mode"><label><input type="radio" name="mode" id="air" value="air" checked>Flight (Delta)</label><label><input type="radio" name="mode" id="car" value="car">Car</label></div></fieldset>
+<div class="row" id="datesPart"><div><label for="out">Depart</label><input type="date" id="out"></div><div><label for="back">Return</label><input type="date" id="back"></div></div>
+<section id="airPart" aria-label="Flight">
+<div class="row"><div><label for="apFrom">From airport</label><select id="apFrom"></select><input id="apFromCode" maxlength="3" placeholder="3-letter code" aria-label="From airport code"></div><div><label for="apTo">To airport</label><select id="apTo"></select><input id="apToCode" maxlength="3" placeholder="3-letter code" aria-label="To airport code"></div></div>
+<div class="find"><a class="go" id="find" target="_blank" rel="noopener">Find Delta flights</a><small id="findHint"></small></div>
+<div class="row"><div><label for="fare">Round-trip airfare ($)</label><input id="fare" inputmode="decimal" placeholder="Type the fare you found"></div><div><label for="flights">Flight numbers (optional)</label><input id="flights" maxlength="80"></div></div></section>
+<section id="carPart" aria-label="Car" hidden><div class="row"><div><label for="miles">Round-trip miles</label><input id="miles" inputmode="decimal"><small id="milesHint"></small></div><div id="rateBox"><label for="rate">Rate per mile ($)</label><input id="rate" inputmode="decimal"><small id="rateHint"></small></div></div>
+<div class="find"><a class="go" id="maps" target="_blank" rel="noopener">Check miles on Google Maps</a></div></section>
+</div>
+<div class="card"><label class="check"><input type="checkbox" id="useRental">Include rental car (Enterprise)</label>
+<section id="rentalPart" aria-label="Rental car" hidden><div class="find"><a class="go" href="https://www.enterprise.com/en/home.html" target="_blank" rel="noopener">Get Enterprise price</a><small id="rentalHint"></small></div>
+<div class="row"><div><label for="rental">Enterprise total for the rental ($)</label><input id="rental" inputmode="decimal" placeholder="Type the total you were quoted"><small>Use the full total with taxes and fees, not the daily rate.</small></div><div><label for="dist">Approximate miles to drive, whole trip</label><input id="dist" inputmode="decimal"><small id="distHint"></small></div></div>
+<div class="row"><div><label for="gas">Gas price per gallon ($)</label><input id="gas" inputmode="decimal"><small><span id="gasHint"></span> <a href="https://www.eia.gov/petroleum/gasdiesel/" target="_blank" rel="noopener">EIA weekly prices</a></small></div><div><label for="mpg">Car’s miles per gallon</label><input id="mpg" inputmode="decimal"><small>30 is a cautious figure for a compact or midsize car. Use about 25 for an SUV.</small></div></div></section>
+</div>
+<div class="card"><label class="check"><input type="checkbox" id="useHotel">Include hotel (Booking.com)</label>
+<section id="hotelPart" aria-label="Hotel" hidden><div class="find"><a class="go" id="hotelLink" target="_blank" rel="noopener">Find hotels rated 8.0+</a><small id="hotelHint"></small></div>
+<div class="row"><div><label for="hotel">Hotel total for the stay ($)</label><input id="hotel" inputmode="decimal" placeholder="Type the total you found"><small id="hotelNights"></small></div><div><label for="hotelName">Hotel name (optional)</label><input id="hotelName" maxlength="80"></div><div><label for="score">Guest rating (optional)</label><input id="score" inputmode="decimal" placeholder="8.0 or higher"><small id="scoreHint">Minimum 8.0 on Booking.com.</small></div></div></section>
+</div>
+<div class="card"><label class="check"><input type="checkbox" id="useMeals" checked>Include meal allowance</label>
+<label class="check sub" id="gsaRow"><input type="checkbox" id="gsa">Use GSA per diem rates for the destination</label>
+<div class="row" id="mealPart"><div id="gsaBox" role="status"><span class="lab">GSA meals and incidentals</span><p><b id="gsaRate"></b></p><small id="gsaWhere"></small><small><a id="gsaLink" target="_blank" rel="noopener">Check this rate on GSA.gov</a></small></div><div id="handBox"><label for="meal">Amount per day ($)</label><input id="meal" inputmode="decimal"></div><div><label for="days">Days of travel</label><input type="number" id="days" min="1" max="90" step="1"><small id="daysHint"></small></div></div>
+</div>
+<button type="button" class="link" id="reset">Start a new estimate</button></form>
+<aside aria-label="Estimate"><div class="in"><div class="codes"><span id="cA">From</span><svg viewBox="0 0 100 56" preserveAspectRatio="none" aria-hidden="true"><path id="path" fill="none" stroke="#fff" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><span id="cB">To</span></div>
+<div class="places"><span id="pA"></span><span id="pB"></span></div><p id="when"></p><div id="lines"></div>
+<div class="sum"><span id="sumLabel">Total</span><output id="total" aria-live="polite">$0.00</output></div>
+<button id="copy" type="button">Copy estimate</button><textarea id="plain" readonly hidden aria-label="Estimate text"></textarea>
+<p class="fine" id="fine"></p></div></aside></main>
+<script>
+{
+const $=id=>document.getElementById(id),KEY='instructor-travel-v1';
+// Where each gas price applies: EIA's ten city areas (whole counties only), then nine states, then regions.
+const GAS_CITIES={YBOS:['Boston','MA:Essex,Middlesex,Norfolk,Plymouth,Suffolk;NH:Rockingham,Strafford'],YORD:['Chicago','IL:Cook,DuPage,Kane,Lake,McHenry,Will;IN:Lake,Porter'],YCLE:['Cleveland','OH:Cuyahoga,Geauga,Lake,Lorain,Medina'],YDEN:['Denver','CO:Adams,Arapahoe,Broomfield,Clear Creek,Denver,Douglas,Elbert,Gilpin,Jefferson,Park'],Y44HO:['Houston','TX:Brazoria,Chambers,Fort Bend,Galveston,Harris,Liberty,Montgomery,Waller'],Y05LA:['Los Angeles','CA:Los Angeles,Orange,Ventura'],YMIA:['Miami','FL:Broward,Miami-Dade,Palm Beach'],Y35NY:['New York City','NJ:Bergen,Essex,Hudson,Hunterdon,Middlesex,Monmouth,Morris,Ocean,Passaic,Somerset,Sussex,Union;NY:Bronx,Kings,Nassau,New York,Orange,Putnam,Queens,Richmond,Rockland,Suffolk,Westchester;CT:Fairfield'],Y05SF:['San Francisco','CA:Alameda,Contra Costa,Marin,San Francisco,San Mateo'],Y48SE:['Seattle','WA:King,Pierce,Snohomish']};
+const GAS_STATES={CA:'California',CO:'Colorado',FL:'Florida',MA:'Massachusetts',MN:'Minnesota',NY:'New York',OH:'Ohio',TX:'Texas',WA:'Washington'};
+const GAS_REGIONS={R1X:['New England','CT ME MA NH RI VT'],R1Y:['Central Atlantic','DE DC MD NJ NY PA'],R1Z:['Lower Atlantic','FL GA NC SC VA WV'],R20:['Midwest','IL IN IA KS KY MI MN MO NE ND SD OH OK TN WI'],R30:['Gulf Coast','AL AR LA MS NM TX'],R40:['Rocky Mountain','CO ID MT UT WY'],R5XCA:['West Coast outside California','AK AZ HI NV OR WA']};
+const gasCounty={};for(const[k,[,list]]of Object.entries(GAS_CITIES))for(const part of list.split(';')){const[st,cs]=part.split(':');for(const c of cs.split(','))gasCounty[st+'|'+c+' County']=k}
+// prices = EIA gas, meals = GSA rates, settings = mileage rate. All three are loaded from files beside this page.
+let prices=null,meals=null,settings={mileageRate:.76,mileageNote:''};
+function gasPrice(c){if(!prices)return null;const a=prices.areas,pickArea=(k,name)=>a[k]?{v:a[k],name}:null;
+  if(!c)return pickArea('NUS','the U.S. (until you pick a destination)');if(c.cc!=='US')return null;
+  const k=gasCounty[c.reg+'|'+c.county],g=Object.entries(GAS_REGIONS).find(([,[,s]])=>s.split(' ').includes(c.reg));
+  return k&&pickArea(k,'the '+GAS_CITIES[k][0]+' area')||GAS_STATES[c.reg]&&pickArea('S'+c.reg,GAS_STATES[c.reg])||g&&pickArea(g[0],'the '+g[1][0]+' region')||pickArea('NUS','the U.S.')}
+let cities=[],airports=[],ready=false,failed=false;
+const pick={from:null,to:null};let milesTyped=false,daysTyped=false,distTyped=false,gasTyped=false,rateTyped=false;
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const ahead=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
+const day=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const usd=v=>v.toLocaleString('en-US',{style:'currency',currency:'USD'});
+const fmtDay=s=>day(s).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
+const norm=s=>s.normalize('NFD').replace(/\p{Mn}/gu,'').toLowerCase().replace(/[.'’]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim().split(' ').map(w=>({saint:'st',ft:'fort',mt:'mount'}[w]||w)).join(' ');
+const label=c=>c.name+', '+c.reg;
+function num(id){const el=$(id),t=el.value.trim(),ok=/^\$?\s?(\d{1,3}(,\d{3})+|\d{1,7})?(\.\d{1,4})?$/.test(t)&&/\d/.test(t);el.setAttribute('aria-invalid',!ok&&t!=='');return ok?Number(t.replace(/[$,\s]/g,'')):null}
+const cents=v=>Math.round((v+Number.EPSILON)*100+1e-7)/100;
+const dist=(a,b)=>{const r=Math.PI/180,x=Math.sin((b.lat-a.lat)*r/2),y=Math.sin((b.lon-a.lon)*r/2);return 7917.6*Math.asin(Math.min(1,Math.sqrt(x*x+Math.cos(a.lat*r)*Math.cos(b.lat*r)*y*y)))};
+const rank=(c,k)=>c.pop*(c.cc==='US'?5:1)+([c.k,c.k1,c.k2].includes(k)?1e12:0);
+const search=(t,n)=>{const k=norm(t);return k.length<2?[]:cities.filter(c=>c.k1.startsWith(k)||c.k2.startsWith(k)).sort((a,b)=>rank(b,k)-rank(a,k)).slice(0,n)};
+const resolve=t=>{const k=norm(t)==='new york'?'new york city':norm(t);return cities.filter(c=>c.k===k||c.k1===k||c.k2===k).sort((a,b)=>rank(b,k)-rank(a,k))[0]||null};
+function near(c){const all=airports.map(a=>({...a,d:dist(c,a)})).filter(a=>a.d<=200).sort((a,b)=>a.d-b.d);let l=all.filter(a=>a.d<=60&&a.size!=='s').sort((a,b)=>(a.size==='l'?0:1)-(b.size==='l'?0:1)||a.d-b.d).slice(0,5);return l.length?l:all.slice(0,3)}
+function rough(a,b){const m=['US','CA','MX'];if(a.reg==='HI'||b.reg==='HI'||!(a.cc===b.cc||m.includes(a.cc)&&m.includes(b.cc)))return null;return Math.round(dist(a,b)*1.2)*2}
+const code=s=>{const v=$(s).value==='other'||!$(s).value?$(s+'Code').value.trim().toUpperCase():$(s).value;return /^[A-Z]{3}$/.test(v)?v:null};
+
+function fillAirports(which){const s=$(which==='from'?'apFrom':'apTo'),c=pick[which];s.replaceChildren();
+  if(c)near(c).forEach(a=>s.add(new Option(a.code+' – '+a.name+' ('+Math.round(a.d)+' mi)',a.code)));
+  s.add(new Option('Other airport code','other'));s.selectedIndex=0;$(s.id+'Code').value=''}
+const clearHotel=()=>{for(const f of['hotel','hotelName','score'])$(f).value=''};
+function routeChanged(which){if(which==='to'){gasTyped=false;clearHotel()}fillAirports(which);$('rental').value='';$('dist').value='';distTyped=false;$('fare').value='';$('flights').value='';milesTyped=false;autoMiles();render()}
+function autoMiles(){if(milesTyped)return;const r=pick.from&&pick.to?rough(pick.from,pick.to):null;$('miles').value=r??'';
+  $('milesHint').textContent=!pick.from||!pick.to?'':r===null?'No road estimate for this route. Type the miles.':'Rough estimate: straight-line distance plus 20%. Replace it with the real miles.'}
+function autoDays(){if(!daysTyped)$('days').value=hasDates()&&$('out').value&&$('back').value?Math.min(90,Math.max(1,Math.round((day($('back').value)-day($('out').value))/864e5)+1)):1}
+
+function cityBox(which){const box=$(which),list=$(which+'List'),hint=$(which+'Hint');let hits=[],at=-1,last='';
+  const close=()=>{list.hidden=true;box.setAttribute('aria-expanded','false');box.removeAttribute('aria-activedescendant')};
+  const choose=c=>{pick[which]=c;box.value=label(c);finish()};
+  const finish=()=>{close();hint.textContent=pick[which]||!box.value.trim()?'':!ready?(failed?'City list did not load. Type airport codes or miles.':'Loading the city list…'):search(box.value,1).length?'Pick the full city name from the list.':'Not in the city list. Type airport codes or miles.';if(box.value!==last){last=box.value;routeChanged(which)}};
+  const commit=()=>{if(!pick[which]&&box.value.trim()){const c=resolve(box.value);if(c)return choose(c)}finish()};
+  const mark=()=>{[...list.children].forEach((li,i)=>li.setAttribute('aria-selected',i===at));if(at>=0)box.setAttribute('aria-activedescendant',which+at)};
+  box.addEventListener('input',()=>{pick[which]=null;hint.textContent='';hits=search(box.value,7);at=-1;list.replaceChildren(...hits.map((c,i)=>{const li=document.createElement('li');li.id=which+i;li.role='option';li.textContent=label(c);li.onpointerdown=e=>{e.preventDefault();choose(c)};return li}));list.hidden=!hits.length;box.setAttribute('aria-expanded',!!hits.length);mark();render()});
+  box.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(!list.hidden&&at>=0)choose(hits[at]);else if(!list.hidden&&!resolve(box.value))choose(hits[0]);else commit()}else if(e.key==='Escape')close();else if((e.key==='ArrowDown'||e.key==='ArrowUp')&&!list.hidden){e.preventDefault();at=Math.max(0,Math.min(hits.length-1,at+(e.key==='ArrowDown'?1:-1)));mark()}});
+  box.addEventListener('blur',commit);
+  return {choose,commit,sync:()=>{last=box.value}}}
+const boxes={from:cityBox('from'),to:cityBox('to')};
+
+// GSA meals and incidentals (M&IE). First and last day of travel are paid at 75%. GSA years start October 1.
+const gsaYear=d=>d.getFullYear()+(d.getMonth()>=9?1:0);
+function gsaRate(d){const c=pick.to;if(!c)return{why:$('to').value.trim()?'Pick the destination from the city list':'Enter the destination city'};
+  if(!meals)return{why:'GSA rates did not load. Clear the GSA box and type an amount.'};
+  if(!c.county)return{why:'GSA rates cover the 48 states and DC only. Clear the GSA box and type an amount.'};
+  const want=gsaYear(d),have=Object.keys(meals.years).map(Number).sort((a,b)=>a-b),year=have.includes(want)?want:have.filter(y=>y<want).pop()??have[0],t=meals.years[year];
+  const a=t.areas.find(a=>a.cities.includes(c.reg+'|'+c.name))||t.areas.find(a=>a.places.includes(c.reg+'|'+c.county)),full=a?a.rate:t.standard;
+  return{full,edge:full*.75,year,late:year!==want&&want,area:a,where:(a?a.label+' area':'Standard rate')+', '+c.county}}
+const tripStart=()=>hasDates()&&$('out').value?day($('out').value):new Date();
+function gsaMeals(n){const start=tripStart(),first=gsaRate(start);if(!first.full)return{a:null,d:first.why};let sum=0;const groups=new Map();
+  for(let i=0;i<n;i++){const g=gsaRate(new Date(start.getFullYear(),start.getMonth(),start.getDate()+i)),end=i===0||i===n-1,v=end?g.edge:g.full,k=(end?'e':'f')+v;sum+=v;const o=groups.get(k)||{end,v,n:0};o.n++;groups.set(k,o)}
+  const l=[...groups.values()],ends=l.filter(o=>o.end),mid=l.filter(o=>!o.end);
+  return{a:cents(sum),d:[n===1?'1 day at '+usd(ends[0].v):ends.length===1?'First and last day 2 \u00d7 '+usd(ends[0].v):'First day '+usd(ends[0].v)+', last day '+usd(ends[1].v),...mid.map(o=>o.n+(o.n===1?' full day':' full days')+' \u00d7 '+usd(o.v))].join(', plus ')}}
+// A hotel stay needs dates, so car trips show the date boxes when a hotel is included.
+const MIN_SCORE=8,hasDates=()=>$('air').checked||$('useHotel').checked;
+const nights=()=>$('out').value&&$('back').value?Math.round((day($('back').value)-day($('out').value))/864e5):0;
+function hotelUrl(c){const q=new URLSearchParams({ss:label(c)+(c.cc==='US'?', United States':c.cc==='CA'?', Canada':''),checkin:$('out').value,checkout:$('back').value,group_adults:1,no_rooms:1,group_children:0,selected_currency:'USD',nflt:'ht_id=204;review_score=80'});return 'https://www.booking.com/searchresults.html?'+q} // 204 = Hotels, 80 = Very Good: 8+
+function estimate(){const air=$('air').checked,lines=[];
+  if(air){const f=num('fare');lines.push({t:'Delta round trip',a:f===null?null:cents(f),d:$('flights').value.trim()||(f===null?'Find a flight, then type the airfare':'Airfare entered by hand')})}
+  else if(!$('useRental').checked){const m=num('miles'),r=num('rate');lines.push({t:'Driving',a:m===null||r===null?null:cents(m*r),d:m===null?'Enter the round-trip miles':r===null?'Enter the rate per mile':m.toLocaleString('en-US')+' mi round trip × $'+r.toFixed(Math.max(2,(String(r).split('.')[1]||'').length))+' per mile'})}
+  if($('useRental').checked){const c=num('rental');lines.push({t:'Enterprise rental car',a:c===null?null:cents(c),d:c===null?'Get a price, then type the total':'Total entered by hand'});
+    const m=num('dist'),g=num('gas'),e=num('mpg'),n=v=>v.toLocaleString('en-US');
+    lines.push({t:'Rental car fuel',a:m===null||g===null||!e?null:cents(m/e*g),d:m===null?'Enter the miles to drive':g===null?'Enter the gas price':!e?'Enter the miles per gallon':n(m)+' mi \u00f7 '+n(e)+' mpg \u00d7 '+usd(g)+' per gallon'})}
+  if($('useHotel').checked){const t=num('hotel'),n=nights(),q=num('score'),name=$('hotelName').value.trim(),low=q!==null&&(q<MIN_SCORE||q>10);$('score').setAttribute('aria-invalid',low||q===null&&$('score').value.trim()!=='');
+    lines.push({t:'Hotel (Booking.com)',a:n<1||low||t===null?null:cents(t),d:n<1?'Set a return date after the departure':low?(q>10?'The rating goes up to 10':'Rated below the 8.0 minimum. Choose another hotel.'):t===null?'Find a hotel, then type the total':(name?name+', ':'')+(q!==null?'rated '+q.toFixed(1)+', ':'')+n+(n===1?' night':' nights, about '+usd(t/n)+' a night')})}
+  if($('useMeals').checked){const p=num('meal'),n=Number($('days').value),ok=Number.isInteger(n)&&n>=1&&n<=90;$('days').setAttribute('aria-invalid',!ok);
+    if($('gsa').checked){const g=ok?gsaMeals(n):{a:null,d:'Enter 1 to 90 days'};lines.push({t:'Meals (GSA per diem)',a:g.a,d:g.d})}
+    else lines.push({t:'Meal allowance',a:p===null||!ok?null:cents(p*n),d:p===null?'Enter the amount per day':!ok?'Enter 1 to 90 days':usd(p)+' × '+n+(n===1?' day':' days')})}
+  return{air,lines,total:lines.reduce((s,l)=>s+(l.a||0),0),done:lines.every(l=>l.a!==null),from:$('from').value.trim(),to:$('to').value.trim(),when:hasDates()&&$('out').value&&$('back').value?fmtDay($('out').value)+' to '+fmtDay($('back').value):''}}
+const notIncluded=()=>{const t=($('useHotel').checked?'':'hotel, ')+($('useRental').checked?'':'rental car, ')+'parking, tolls and baggage';return t[0].toUpperCase()+t.slice(1)};
+function render(){const air=$('air').checked;$('rentalPart').hidden=!$('useRental').checked;$('rateBox').hidden=!air&&$('useRental').checked;if(!distTyped)$('dist').value=air?'':$('miles').value;
+  const c=pick.to,gp=gasPrice(c),week=prices?day(prices.week).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'',late=prices&&(Date.now()-day(prices.week))/864e5>16;
+  if(!gasTyped)$('gas').value=gp?gp.v.toFixed(2):'';
+  $('gasHint').textContent=(gasTyped?'Your own price. '+(gp?'EIA average for '+gp.name+', week of '+week+': '+usd(gp.v)+'.':''):gp?'EIA average for '+gp.name+', week of '+week+'.':!prices?'Gas prices did not load. Type a price per gallon.':'EIA covers U.S. prices only. Type a price per gallon in U.S. dollars.')+(gp&&c&&['AK','HI'].includes(c.reg)?' Prices in '+(c.reg==='HI'?'Hawaii':'Alaska')+' usually run higher, so check locally.':'')+(gp&&late?' This price is more than two weeks old.':'');
+  if(!rateTyped)$('rate').value=settings.mileageRate.toFixed(3).replace(/0$/,'');$('rateHint').textContent=rateTyped?'Your own rate. Reference: $'+settings.mileageRate+'.':settings.mileageNote?settings.mileageNote+'.':'';
+  $('distHint').textContent=air?'Airport to the customer site and back, plus daily driving.':distTyped?'':'Starts as your round-trip miles. Add any local driving.';$('fine').textContent=notIncluded()+' are not included.'+(air||$('useRental').checked||$('useHotel').checked?' Prices can change until booked.':'');$('airPart').hidden=!air;$('datesPart').hidden=!hasDates();$('hotelPart').hidden=!$('useHotel').checked;$('carPart').hidden=air;$('mealPart').hidden=$('gsaRow').hidden=!$('useMeals').checked;
+  const useGsa=$('gsa').checked,g=gsaRate(tripStart());$('gsaBox').hidden=!useGsa;$('handBox').hidden=useGsa;
+  $('gsaRate').textContent=g.full?usd(g.full)+' per full day, '+usd(g.edge)+' first and last day':g.why;
+  $('gsaWhere').textContent=!g.full?'':g.where+'. Fiscal year '+g.year+'.'+(g.late?' GSA rates for fiscal year '+g.late+' are not available yet, so these are the '+g.year+' rates.':'');
+  $('gsaLink').href=g.full?'https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-results?action=perdiems_report&fiscal_year='+g.year+'&state='+pick.to.reg+'&city='+(g.area&&g.area.label.split(' / ').includes(pick.to.name)?encodeURIComponent(pick.to.name):'')+'&zip=':'https://www.gsa.gov/travel/plan-book/per-diem-rates';
+  $('daysHint').textContent=!useGsa?'':hasDates()?(daysTyped?'':'Counted from your travel dates, both travel days included.'):'Count the days you leave and return.';
+  for(const s of['apFrom','apTo'])$(s+'Code').hidden=$(s).value!=='other'&&!!$(s).value;
+  const e=estimate(),a=code('apFrom'),b=code('apTo'),datesOk=$('out').value&&$('back').value&&$('back').value>=$('out').value,old=datesOk&&$('out').value<iso(new Date());
+  $('cA').textContent=air&&a||'From';$('cB').textContent=air&&b||'To';$('pA').textContent=e.from;$('pB').textContent=e.to;
+  $('path').setAttribute('d',air?'M2 46 Q50 -22 98 46':'M2 40 C28 40 26 14 50 14 S72 40 98 40');$('path').setAttribute('stroke-dasharray',air?'none':'14 8');
+  $('when').textContent=e.when||(air?'':'Round trip by car');
+  $('lines').replaceChildren(...e.lines.map(l=>{const d=document.createElement('div');d.className='item';const t=document.createElement('b'),m=document.createElement('b'),s=document.createElement('span');t.textContent=l.t;m.textContent=l.a===null?'—':usd(l.a);s.textContent=l.d;d.append(t,m,s);return d}));
+  $('sumLabel').textContent=e.done?'Total':'Total so far';$('total').textContent=usd(e.total);
+  const same=a&&a===b,go=a&&b&&!same&&datesOk&&!old;
+  if(go)$('find').href=deltaLink(a,b,$('out').value,$('back').value);else $('find').removeAttribute('href');
+  $('findHint').textContent=!datesOk?'Set a return date on or after the departure.':old?'The departure date has passed.':same?'Both cities use the same airport.':!go?'Enter both cities first.':'Opens Google Flights showing only Delta for this route and dates. Pick both flights there, then type the round-trip fare below. Fares may be Basic Economy.'+also();
+  $('findHint').className=!datesOk||old||same?'bad':'';
+  const place=air&&b||e.to;$('rentalHint').textContent=!place?'Enter the destination city first.':air?'On Enterprise, enter '+place+(datesOk?', pick up '+fmtDay($('out').value)+', return '+fmtDay($('back').value):'')+'. Then type the total below.':'On Enterprise, enter the pick-up city and your dates, then type the total below. The rental and its fuel replace the rate per mile.';
+  if(e.from&&e.to)$('maps').href='https://www.google.com/maps/dir/?api=1&travelmode=driving&origin='+encodeURIComponent(e.from)+'&destination='+encodeURIComponent(e.to);else $('maps').removeAttribute('href');
+  const hn=nights(),hc=pick.to,hok=hc&&datesOk&&!old&&hn>0;if(hok)$('hotelLink').href=hotelUrl(hc);else $('hotelLink').removeAttribute('href');
+  $('hotelHint').textContent=!hc?'Pick the destination city from the list first.':!datesOk||hn<1?'Set a return date after the departure.':old?'The departure date has passed.':'Opens Booking.com for '+label(hc)+' and your dates, set to hotels rated 8.0 or higher, 1 adult, 1 room. Check that the filters "Hotels" and "Very Good: 8+" are on.';
+  $('hotelNights').textContent=hn>0?'For '+hn+(hn===1?' night':' nights')+'. Include taxes and charges.':'';
+  $('plain').hidden=true;save()}
+// Google Flights keeps a search in a compact "tfs" code: round trip, one adult, economy, airline filter DL on both legs.
+function deltaLink(a,b,out,back){const chars=s=>[...s].map(c=>c.charCodeAt(0)),tag=n=>n<128?[n]:[n&127|128,n>>7],num=(f,v)=>[...tag(f*8),v],box=(f,x)=>[...tag(f*8+2),x.length,...x];
+  const port=(f,c)=>box(f,[...num(1,1),...box(2,chars(c))]),leg=(d,x,y)=>box(3,[...box(2,chars(d)),...box(6,chars('DL')),...port(13,x),...port(14,y)]);
+  const code=btoa(String.fromCharCode(...num(1,28),...num(2,2),...leg(out,a,b),...leg(back,b,a),...num(8,1),...num(9,1),...num(14,1),...num(19,1))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+  return 'https://www.google.com/travel/flights/search?tfs='+code+'&hl=en&gl=us&curr=USD'}
+function also(){const l=['from','to'].flatMap(w=>pick[w]?near(pick[w]).filter(x=>x.size==='l'&&x.code!==code(w==='from'?'apFrom':'apTo')).map(x=>x.code):[]);return l.length?' Nearby airports to compare: '+l.join(', ')+'.':''}
+const FIELDS=['from','to','out','back','apFromCode','apToCode','fare','flights','miles','rate','rental','dist','gas','mpg','hotel','hotelName','score','meal','days'];
+function save(){if(!ready)return;try{const v={};FIELDS.forEach(f=>v[f]=$(f).value);localStorage.setItem(KEY,JSON.stringify({v,apFrom:$('apFrom').value,apTo:$('apTo').value,air:$('air').checked,meals:$('useMeals').checked,gsa:$('gsa').checked,rentalOn:$('useRental').checked,hotelOn:$('useHotel').checked,milesTyped,daysTyped,distTyped,gasTyped,rateTyped,saveVersion:2}))}catch{}}
+function restore(){let s=null;try{s=JSON.parse(localStorage.getItem(KEY))}catch{}if(!s||!s.v)return;
+  for(const w of['from','to']){$(w).value=s.v[w]||'';pick[w]=resolve($(w).value);boxes[w].sync();fillAirports(w)}
+  FIELDS.forEach(f=>{if(s.v[f]!=null)$(f).value=s.v[f]});for(const a of['apFrom','apTo'])if([...$(a).options].some(o=>o.value===s[a]))$(a).value=s[a];
+  $('air').checked=s.air!==false;$('car').checked=s.air===false;$('useMeals').checked=s.meals!==false;$('gsa').checked=s.gsa===true;$('useRental').checked=s.rentalOn===true;$('useHotel').checked=s.hotelOn===true;milesTyped=!!s.milesTyped;daysTyped=!!s.daysTyped;distTyped=!!s.distTyped;gasTyped=!!s.gasTyped;rateTyped=s.rateTyped??(!!s.v.rate&&s.v.rate!=='0.76');
+  if($('out').value<iso(new Date())){$('out').value=ahead(21);$('back').value=ahead(24);clearHotel();$('rental').value='';$('fare').value='';$('flights').value='';autoDays()}}
+function text(){const e=estimate();return['INSTRUCTOR TRAVEL ESTIMATE','From: '+e.from,'To: '+e.to,'Travel: '+(e.air?'Flight (Delta)':'Car'),...(e.when?['Dates: '+e.when]:[]),'',...e.lines.map(l=>l.t+': '+(l.a===null?'not entered':usd(l.a))+' ('+l.d+')'),'',(e.done?'TOTAL: ':'TOTAL SO FAR (incomplete): ')+usd(e.total),notIncluded()+' not included.'].join('\n')}
+$('form').addEventListener('submit',e=>e.preventDefault());
+for(const id of['air','car','useHotel'])$(id).addEventListener('change',()=>{autoDays();render()});
+for(const id of['out','back'])$(id).addEventListener('change',()=>{if(id==='out'&&$('out').value&&$('back').value<$('out').value){const d=day($('out').value);d.setDate(d.getDate()+3);$('back').value=iso(d)}$('back').min=$('out').value;clearHotel();$('rental').value='';$('fare').value='';$('flights').value='';autoDays();render()});
+for(const id of['apFrom','apTo'])$(id).addEventListener('change',()=>{if(id==='apTo'){$('rental').value='';$('dist').value='';distTyped=false}$('fare').value='';$('flights').value='';render()});
+for(const id of['apFromCode','apToCode','fare','flights','meal','useMeals','gsa','useRental','rental','mpg','hotel','hotelName','score'])$(id).addEventListener('input',render);
+$('miles').addEventListener('input',()=>{milesTyped=true;$('milesHint').textContent='';render()});
+// Typing replaces the automatic value; leaving the box empty brings it back.
+$('rate').addEventListener('input',()=>{rateTyped=true;render()});$('rate').addEventListener('change',()=>{rateTyped=$('rate').value.trim()!=='';render()});
+$('dist').addEventListener('input',()=>{distTyped=true;render()});$('dist').addEventListener('change',()=>{distTyped=$('dist').value.trim()!=='';render()});
+$('gas').addEventListener('input',()=>{gasTyped=true;render()});$('gas').addEventListener('change',()=>{gasTyped=$('gas').value.trim()!=='';render()});
+$('days').addEventListener('input',()=>{daysTyped=true;render()});
+$('reset').addEventListener('click',()=>{$('to').value='';pick.to=null;boxes.to.sync();$('toHint').textContent='';for(const f of['fare','flights','rental','dist','meal'])$(f).value='';daysTyped=false;$('out').value=ahead(21);$('back').value=ahead(24);$('back').min=ahead(21);routeChanged('to');autoDays();render();$('to').focus()});
+let timer;$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text());$('copy').textContent='Copied'}catch{$('plain').value=text();$('plain').hidden=false;$('plain').select();let ok=false;try{ok=document.execCommand('copy')}catch{}$('plain').hidden=ok;$('copy').textContent=ok?'Copied':'Press Ctrl+C to copy'}clearTimeout(timer);timer=setTimeout(()=>$('copy').textContent='Copy estimate',2500)});
+$('out').min=iso(new Date());$('out').value=ahead(21);$('back').value=ahead(24);$('back').min=ahead(21);$('mpg').value='30';fillAirports('from');fillAirports('to');autoDays();render();
+(async()=>{try{const load=(u,must)=>fetch(u,must?{}:{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{if(must)throw e;return null});
+  const[c,a,p,m,x]=await Promise.all([load('cities.json',1),load('airports.json',1),load('prices.json'),load('perdiem.json'),load('settings.json')]);
+  airports=a.map(([code,name,cc,lat,lon,size])=>({code,name,cc,lat,lon,size}));prices=p;meals=m;if(x&&x.mileageRate>0)settings=x;cities=c.map(([name,reg,long,cc,lat,lon,pop,county])=>{const k=norm(name);return{name,reg,cc,lat,lon,pop,county,k,k1:k+' '+norm(reg),k2:k+' '+norm(long)}});
+  ready=true;if(!$('from').value&&!$('to').value)restore();else for(const w of['from','to'])if(document.activeElement===$(w))$(w).dispatchEvent(new Event('input'));else{boxes[w].commit()}autoMiles2();render()}
+  catch{failed=true;ready=true;$('fromHint').textContent='City list did not load. Type airport codes or miles.';render()}})();
+function autoMiles2(){if($('miles').value==='')autoMiles()}
+}
+</script></body></html>
