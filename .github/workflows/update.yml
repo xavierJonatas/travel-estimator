@@ -1,0 +1,56 @@
+name: Update prices and publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Tuesday and Wednesday, 11:23 UTC. EIA posts new gas prices Monday evening, or Tuesday after a holiday.
+    - cron: "23 11 * * 2,3"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Get new prices
+        id: prices
+        continue-on-error: true
+        env:
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+          GSA_API_KEY: ${{ secrets.GSA_API_KEY }}
+        run: python3 scripts/update.py
+
+      - name: Save new prices
+        run: |
+          git config user.name "price-updater"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/prices.json site/perdiem.json
+          git diff --cached --quiet || (git commit -m "Update reference prices" && git push)
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - name: Publish the page
+        id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Report a failed price update
+        if: steps.prices.outcome == 'failure'
+        run: |
+          echo "::error::The page is online with the last good prices, but an update failed. Open 'Get new prices' above for the reason."
+          exit 1
